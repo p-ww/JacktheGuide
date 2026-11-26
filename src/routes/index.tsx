@@ -74,7 +74,7 @@ function Home() {
           <h2 className="mt-4 text-5xl md:text-6xl">A thoughtful way to get outside.</h2>
           <div className="mt-6 h-px w-16 bg-brass" />
           <p className="mt-6 text-lg text-muted-foreground">
-            Jack Leddington grew up in Salida. After studying philosophy in a bigger city, he came home to the hills and streams he knows best. An avid fisherman and small-game hunter, he's drawn to practical skill, real places, and good conversation.
+            Jack Leddington grew up in Salida. After studying philosophy, he came home to the hills and streams he knows best. An avid fisherman and small-game hunter, he's drawn to practical skill, real places, and good conversation.
           </p>
           <Link to="/about" className={btn({ variant: "outline", className: "mt-8" })}>More about Jack</Link>
         </div>

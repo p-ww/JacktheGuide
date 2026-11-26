@@ -33,9 +33,9 @@ function About() {
           <div className="mt-8 h-px w-16 bg-brass" />
           <div className="mt-8 space-y-5 text-lg">
             <p className="font-serif text-2xl leading-snug">Jack Leddington is 24, and he grew up in Salida, where the hills, river bends, and nearby streams became familiar country.</p>
-            <p>He left for university in a bigger city, earned a degree in philosophy, and came home. He lives in Salida today.</p>
-            <p>He is an avid fisherman and small-game hunter, especially drawn to rabbits and squirrels. He knows this country through time spent in it, and he enjoys sharing an outdoor day with people as much as the pursuit itself.</p>
-            <p>His seasonal work is in skydiving, where he jumps and helps pack parachutes. The combination of study and hands-on work is part of what makes his story interesting: a curious mind, a practical streak, and a strong connection to place.</p>
+            <p>He left for university, earned a degree in philosophy, and came home. He lives in Salida today.</p>
+            <p>He is an avid fisherman and small-game hunter. He knows this country through time spent in it, and he enjoys sharing an outdoor day with people as much as the pursuit itself.</p>
+            <p>Jack works seasonally in skydiving, but his feet are never far from the ground he calls home. He’s most at ease on the river or out in the hills, and guiding fishing and small-game trips would give him a way to share the country he grew up exploring.</p>
             <p>He values authenticity, time in nature, and the kind of conversation that only seems to happen outdoors. The idea behind Jack, the Guide is simple: small, personal trips shaped around the land, the conditions, and the people along for the day.</p>
           </div>
         </div>
