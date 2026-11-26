@@ -32,6 +32,6 @@ use the editor.
 - Trip rates, inclusions and outline text live in src/lib/trips.ts; pages read from it so prices stay consistent.
 - Site is a noindex concept with no backend; the planner keeps drafts in memory only.
 
-- Optional GitHub Pages export: `GITHUB_PAGES=true` in vite.config.ts switches to base /JacktheGuide/ with prerendered routes in dist/client; keep the default build untouched. Why: GitHub Pages is static and the default build targets a Worker.
+- Optional GitHub Pages export: `GITHUB_PAGES=true` in vite.config.ts switches to base /JacktheGuide/ with prerendered routes assembled into dist/client by scripts/finalize-pages.mjs (accepts dist/client or Nitro .output/public, flat or nested under JacktheGuide/); keep the default build untouched. Why: GitHub Pages is static and the default build targets a Worker.
 - Site photos are tracked files in src/assets/photos imported via Vite, not CDN pointers. Why: the source must stay self-contained for export.
 
